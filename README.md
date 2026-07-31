@@ -1,60 +1,40 @@
 # <h1 align="center">Hi 👋, I'm Pradeep Kumar</h1>
-
 <h3 align="center">
 Computer Science & Engineering (Cyber Security) Student | Full Stack Developer | Passionate Problem Solver
 </h3>
-
 <p align="center">
 Building secure, scalable, and modern web applications while continuously learning new technologies.
 </p>
-
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Cyber+Security+Student;React+%7C+Angular+%7C+Node.js;Always+Learning+Something+New" />
 </p>
-
 ---
 
 ## 🚀 About Me
 
 * 🎓 Computer Science & Engineering (Cyber Security) Student at **Aarupadai Veedu Institute of Technology**
-* 💻 Passionate Full Stack Developer
-* 🌱 Currently exploring Cyber Security, Cloud Computing, and System Design
+* 💻 Passionate Full Stack And MEAN Stack Developer
+* 🌱 Currently exploring Cloud Computing, and System Design, Full Stack And MEAN Stack Developer
 * 🔐 Interested in Secure Web Application Development
 * 🤝 Open to Full-Time, Internship, and Freelance Opportunities
 * 🎯 Goal: To become a Software Engineer building secure and scalable products
 
----
-
 ## 🛠️ Tech Stack
 
 ### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,angular,tailwind,bootstrap,vite" />
-</p>
-
+<p><img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,angular,tailwind,bootstrap,vite" /></p>
 ### Backend
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,php" />
-</p>
-
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,php" /></p>
 ### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,mysql" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=mongodb,mysql" /></p>
 
 ### Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm angular, nodejs, expressjs,mongodb" /></p>
 
 ---
 
 # 🚀 Featured Projects
-
 | Project                          | Description                                                                              |
 | -------------------------------- | ---------------------------------------------------------------------------------------- |
 | 🏥 Hospital Management System    | Role-based healthcare management platform with authentication and appointment scheduling |
@@ -80,24 +60,22 @@ Building secure, scalable, and modern web applications while continuously learni
 
 ## 🏆 GitHub Trophies
 
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&row=1&column=6" />
+<p align="center"><img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&row=1&column=6" />
 </p>
 
 ---
 
 ## 📈 Contribution Graph
 
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night" />
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night" />
 </p>
-
 ---
-
 ## 🌱 Currently Learning
 
 * Advanced React
 * Angular Architecture
+* Mongodb
+* express
 * Cyber Security
 * Docker
 * AWS
