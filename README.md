@@ -24,7 +24,7 @@ Building secure, scalable, and modern web applications while continuously learni
 ### Frontend
 <p><img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,angular,tailwind,bootstrap,vite" /></p>
 ### Backend
-<p><img src="https://skillicons.dev/icons?i=nodejs,express,php" /></p>
+<p><img src="https://skillicons.dev/icons?i=nodejs,express,Python" /></p>
 ### Database
 <p><img src="https://skillicons.dev/icons?i=mongodb,mysql" /></p>
 
